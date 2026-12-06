@@ -56,13 +56,13 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 <img width="638" height="461" alt="image" src="https://github.com/user-attachments/assets/f1ed88f1-5492-498d-96a9-8b4b0f16ae5a" />
 
 
-## OUTPUT
-  
-  
-  
-  
-  
 
+
+
+
+
+
+## OUTPUT
 <img width="491" height="350" alt="image" src="https://github.com/user-attachments/assets/13f22e88-9733-4129-b69f-b5d9a7b132fb" />
 
 ## RESULT
